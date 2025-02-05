@@ -19,7 +19,7 @@
 - `purge` - clear all project data
 - `extract` - find translations in source code
 
-### Translation Hosting
+Translation Hosting commands:
 
 - `pull` - download from CDN
 - `publish` - publish changes to CDN

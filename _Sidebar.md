@@ -1,1 +1,1 @@
-test
+# [SimpleLocalize CLI Wiki](https://github.com//simplelocalize/simplelocalize-cli/wiki/Home)

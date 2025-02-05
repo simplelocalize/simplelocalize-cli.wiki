@@ -9,7 +9,7 @@
 * [Download translations]()
 * [Upload translations]()
 
-** ▶️ Available commands
+## ▶️ Available commands
 
 - `init` - creates a sample configuration file
 - `status` - gets translation project details

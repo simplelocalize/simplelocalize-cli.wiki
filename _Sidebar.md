@@ -11,15 +11,18 @@
 
 ## ▶️ Available commands
 
-- `init` - creates a sample configuration file
-- `status` - gets translation project details
-- `upload` - uploads translation files or translation keys 
-- `download` - downloads translation files
-- `auto-translate` - starts [auto-translation](https://simplelocalize.io/auto-translation/) jobs
-- `pull` - downloads translation files from [Translation Hosting](https://simplelocalize.io/translation-hosting/)
-- `publish` - publishes translations to [Translation Hosting](https://simplelocalize.io/translation-hosting/)
-- `purge` - removes all translation, translation keys and languages from the project
-- `extract` - finds and extracts translation keys in your project files
+- `init` - init config file
+- `status` - get project status
+- `upload` - upload translations 
+- `download` - download translations
+- `auto-translate` - auto-translate content
+- `purge` - clear all project data
+- `extract` - find translations in source code
+
+### Translation Hosting
+
+- `pull` - download from CDN
+- `publish` - publish changes to CDN
 
 ## 😣 Support
 

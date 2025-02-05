@@ -1,6 +1,3 @@
-
-## Upload translations
-
 Upload command takes your local files and uploads them to SimpleLocalize. You can specify a path to the file or use placeholders to upload many files at once. 
 A good practise is to **upload only source translations** instead of uploading all translations on each run. You can use `{lang}` placeholder to specify language or locale and `{ns}` placeholder to specify namespace,
 e.g.: `./src/translations/{lang}/{ns}.json`.

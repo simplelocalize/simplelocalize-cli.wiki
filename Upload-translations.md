@@ -22,7 +22,7 @@ Upload format is a format of the file(s) with translations. [See available uploa
 
 Learn more about [upload translations command](https://simplelocalize.io/docs/cli/upload-translations/).
 
-### Example: One file with multiple languages
+## Example: One file with multiple languages
 
 ```bash
 .
@@ -38,7 +38,7 @@ simplelocalize upload
   --uploadFormat multi-language-json
 ```
 
-### Example: One file per language
+## Example: One file per language
 
 In this example we upload only source translations from `./en/messages.json` and uses `--uploadLanguageKey en-GB` to specify language key for the uploaded file for the Translation Editor.
 It's a recommended way to upload source translations.
@@ -62,7 +62,7 @@ simplelocalize upload
   --uploadFormat single-language-json
 ```
 
-### Example: One file per language using placeholders
+## Example: One file per language using placeholders
 
 In this example we use `{lang}` placeholder to upload **many files** at once and specify language key for each file. 
 It's not a recommended way to upload source translations, as it uploads more files than necessary.
@@ -85,7 +85,7 @@ simplelocalize upload
   --uploadFormat single-language-json
 ```
 
-### Example: One file per language and namespace
+## Example: One file per language and namespace
 
 In this example we use `{ns}` placeholder to upload **many files** at once for the English language. We used `--uploadLanguageKey en-GB` to specify language key for the uploaded file for the Translation Editor.  
 

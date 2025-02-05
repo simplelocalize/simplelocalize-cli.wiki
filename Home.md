@@ -1,3 +1,5 @@
+# WORK IN PROGRESS
+
 <p align="center">
   <a href="https://simplelocalize.io">
     <img src="https://github.com/simplelocalize/simplelocalize-cli/raw/master/static/simplelocalize-git-banner.png" width="100%">

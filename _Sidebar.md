@@ -17,7 +17,7 @@
 - `download` - download translations
 - `auto-translate` - auto-translate content
 - `purge` - clear all project data
-- `extract` - find translations in source code
+- `extract` - extract keys from source code
 
 Translation Hosting commands:
 

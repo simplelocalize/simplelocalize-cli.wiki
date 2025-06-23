@@ -3,11 +3,12 @@
 
 ## 📦 Getting Started
 
-* [Installation]()
-* [Features]()
-* [Configuration file](/simplelocalize/simplelocalize-cli/wiki/Configuration-file)
+* [Installation](https://github.com/simplelocalize/simplelocalize-cli/wiki)
 * [Download translations](/simplelocalize/simplelocalize-cli/wiki/Download-translations)
 * [Upload translations](/simplelocalize/simplelocalize-cli/wiki/Upload-translations)
+* [Configuration file](/simplelocalize/simplelocalize-cli/wiki/Configuration-file)
+* [Translation Hosting](/simplelocalize/simplelocalize-cli/wiki/Translation-Hosting)
+* [Other commands](/simplelocalize/simplelocalize-cli/wiki/Additional-commands)
 
 ## Available commands
 

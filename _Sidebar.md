@@ -1,6 +1,5 @@
 # SimpleLocalize CLI
 
-
 ## 📦 Getting Started
 
 * [Installation](https://github.com/simplelocalize/simplelocalize-cli/wiki)
@@ -20,4 +19,5 @@
 - [Changelog](https://simplelocalize.io/changelog/) (Product updates)
 - [YouTube](https://www.youtube.com/channel/UCBpYo2UnHwDGyK175SAKTig) (How-to tutorials)
 
+---
 

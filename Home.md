@@ -25,13 +25,18 @@ You can set `apiKey` in simplelocalize.yml configuration file, pass it as parame
 simplelocalize [command] ...parameters
 ```
 
-Available commands:
+### Available commands:
+
 - `init` - creates a sample configuration file
 - `status` - gets translation project details
 - `upload` - uploads translation files or translation keys 
 - `download` - downloads translation files
 - `auto-translate` - starts auto-translation jobs
-- `pull` - downloads translation files from translation hosting
-- `publish` - publishes translations to translation hosting environment
 - `purge` - removes all translation, translation keys and languages from the project
 - `extract` - finds and extracts translation keys in your project files
+
+
+[Translation Hosting commands](https://github.com/simplelocalize/simplelocalize-cli/wiki/Translation-Hosting):
+
+- `pull` - downloads translation files from translation hosting
+- `publish` - publishes translations to translation hosting environment

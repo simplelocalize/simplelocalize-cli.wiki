@@ -47,7 +47,7 @@ You can use the placeholders as a part of a directory name, or a file name.
 
 ### File format
 
-Change the exported translations format using `--downloadFormat` parameter, for example:
+Change the exported translations format using `--uploadFormat` parameter, for example:
 
 ```
 --uploadFormat java-properties
@@ -96,7 +96,7 @@ Customize import using options using `--uploadOptions`, for example:
 --uploadOptions UPDATE_ORDER,MARK_AS_ACCEPTED
 ```
 
-[See list of all available downloads options](https://simplelocalize.io/docs/general/options/#importupload-options)
+[See list of all available upload options](https://simplelocalize.io/docs/general/options/#importupload-options)
 
 
 # Examples

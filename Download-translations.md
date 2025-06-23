@@ -1,4 +1,4 @@
-Download works similarly to the upload command, but this time it exports translation files from the Translation Editor to your local files.
+Download works similarly to the [upload command](/simplelocalize/simplelocalize-cli/wiki/Upload-translations), but this time it exports translation files from the Translation Editor to your local files.
 
 ```shell
 simplelocalize download 

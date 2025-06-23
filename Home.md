@@ -1,12 +1,3 @@
-# WORK IN PROGRESS
-
-<p align="center">
-  <a href="https://simplelocalize.io">
-    <img src="https://github.com/simplelocalize/simplelocalize-cli/raw/master/static/simplelocalize-git-banner.png" width="100%">
-  </a>
-</p>
-<h3 align="center">Translation Management for software projects</h3>
-<p align="center">The easiest way to manage translation files for web and mobile apps.</p>
 <p align="center">
   <a href="https://simplelocalize.io/">
     <img src="https://github.com/simplelocalize/simplelocalize-cli/raw/master/static/simplelocalize-git-hero.png">
@@ -15,14 +6,14 @@
 
 [![codecov](https://codecov.io/gh/simplelocalize/simplelocalize-cli/branch/master/graph/badge.svg)](https://codecov.io/gh/simplelocalize/simplelocalize-cli)
 
-SimpleLocalize CLI is a command-line tool that allows you to manage translations in your software project,
+**SimpleLocalize CLI** is a command-line tool that allows you to manage translations in your software project,
 and it's a great tool for CI/CD pipelines and localization automation.
 
-- **Upload and download translations.** The main purpose of the command-line tool is to upload and download translation files from [Translation Editor](https://simplelocalize.io/translation-editor/) to your project.
-- **[Auto-translate](https://simplelocalize.io/auto-translation/) strings.** Start auto-translation jobs from the command-line and get translated strings in a few minutes.
-- **[Hosted translations management](https://simplelocalize.io/translation-hosting/).** Push and pull translations from Translation Hosting to your project using the command-line.
-- **[GitHub Actions support](https://github.com/simplelocalize/github-action-cli/).** Use SimpleLocalize CLI in your GitHub Actions workflows.
-- **Check project status.** Get project details from the command-line and check if your translations are up-to-date.
+- **Upload and download translations** - synchronise translation between your source code and [Translation Editor](https://simplelocalize.io/translation-editor/).
+- **[Auto-translate strings](https://simplelocalize.io/auto-translation/)** - Start auto-translation jobs from the command-line and get translated strings in a few minutes.
+- **[Host translations](https://simplelocalize.io/translation-hosting/)** - Push and pull translations from Translation Hosting to your project using the command-line.
+- **[GitHub Actions support](https://github.com/simplelocalize/github-action-cli/)** - Use SimpleLocalize CLI in your GitHub Actions workflows.
+- **Check project status** - Get project details from the command-line and check if your translations are up-to-date.
 
 ## Installation
 
@@ -30,10 +21,10 @@ The installation process is automated by command-line scripts. Both scripts for 
 
 ```shell
 # macOs / Linux / Windows (WSL)
-curl -s https://get.simplelocalize.io/2.7/install | bash
+curl -s https://get.simplelocalize.io/2.8/install | bash
 
 # Windows (PowerShell)
-. { iwr -useb https://get.simplelocalize.io/2.7/install-windows } | iex;
+. { iwr -useb https://get.simplelocalize.io/2.8/install-windows } | iex;
 ```
 
 To change or update the CLI version, run the installation script with the desired version number in the URL, e.g.: 

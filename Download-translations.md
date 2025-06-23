@@ -2,14 +2,12 @@ Download works similarly to the upload command, but this time it exports transla
 
 ```shell
 simplelocalize download 
-  --apiKey <PROJECT_API_KEY>
-  --downloadPath <DOWNLOAD_PATH_PATTERN>
-  --downloadFormat <DOWNLOAD_FORMAT>
+  --apiKey PROJECT_API_KEY
+  --downloadPath DOWNLOAD_PATH
+  --downloadFormat FILE_FORMAT
 ```
 
-Download format is a format of the file(s) with translations. [See available download formats](https://simplelocalize.io/docs/general/file-formats/)
-
-Same as before you can use `{lang}` and `{ns}` placeholders to download many files at once and specify language keys that should be downloaded, eg.:
+## Example
 
 ```shell
 simplelocalize download 
@@ -19,19 +17,76 @@ simplelocalize download
   --downloadLanguageKey en,de,fr
 ```
 
-**Additional parameters:**
-- `--downloadLanguageKey` allows you to download translation for specified languages. E.g.: `--languageKey en,de,fr`.
-- `--downloadCustomerId` allows you to download translations for a specific customer. E.g.: `--customerId ikea`.
-- `--downloadNamespace` allows you to download translations for a specific namespace. E.g.: `--namespace home`.
-- `--downloadOptions` allows you to pass [additional options](https://simplelocalize.io/docs/general/options/) to the download command. E.g.: `--options WRITE_NESTED`.
-- `--downloadSort` allows you to sort translations in the downloaded file. E.g.: `--sort NEWEST_KEYS_FIRST`. Available options: `NEWEST_KEYS_FIRST`, `NEWEST_KEYS_LAST`, `NAMESPACES`, `IMPORT_ORDER`.
 
-Learn more about [download translations command](https://simplelocalize.io/docs/cli/download-translations/).
+### Output file path
+
+Change where the exported translations should be stored using `--downloadPath` parameter, for example:
+
+```
+# one file
+--downloadPath ./src/messages.json
+
+# split by language
+--downloadPath ./src/{lang}messages.json
+
+# split by language and namespace
+--downloadPath ./src/{lang}/{ns}/messages.json
+
+```
+
+Available placeholders for download path:
+
+- `{lang}` - language key
+- `{ns}` - namespace
+
+You can use the placeholders as a part of a directory name, or a file name.
+
+### File format
+
+Change the exported translations format using `--downloadFormat` parameter, for example:
+
+```
+--downloadFormat java-properties
+```
+
+[See list of available file formats](https://simplelocalize.io/docs/general/file-formats/)
+
+### Filter languages to export
+
+Choose which languages you want to export using `--downloadLanguageKey` parameter, for example:
+
+```
+--downloadLanguageKey en,pl,fr
+```
+
+Use language keys that you configured in the 'Languages' tab. 
 
 
-# Examples
+### Sort translations
 
-## One file with multiple languages
+You can change the default sort order using `--downloadSort` parameter with one of those values:
+
+- `LEXICOGRAPHICAL` - sort alphabetically using the lexicographical algorithm
+- `NEWEST_KEYS_FIRST` - sort by translation key creation date, newest first
+- `NEWEST_KEYS_LAST` - sort by translation key creation date, oldest first
+- `NAMESPACES` - sort by namespaces alphabetically 
+- `IMPORT_ORDER` - sort by the import order
+
+
+### Options
+
+Customize exported translations using options using `--downloadOptions`, for example:
+
+```
+--downloadOptions WRITE_NESTED,DEFAULT_IF_MISSING
+```
+
+[See list of all available downloads options](https://simplelocalize.io/docs/general/options/#exportdownload-options)
+
+
+## Examples
+
+### One file with multiple languages
 
 Command:
 ```
@@ -48,7 +103,7 @@ Expected output:
     └── messages.json
 ```
 
-## One file per language
+### One file per language
 
 Command:
 ```
@@ -68,7 +123,7 @@ simplelocalize download
     └── messages.json
 ```
 
-## One file per language and namespace
+### One file per language and namespace
 
 Command:
 ```

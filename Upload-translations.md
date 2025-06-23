@@ -85,7 +85,7 @@ By default, only empty translations are updated with the values from the upload,
 simplelocalize upload
   --uploadPath ./locales/messages.json
   --uploadFormat multi-language-json
-  --replace # <-- add this
+  --overwrite # <-- add this
 ```
 
 ### Options

@@ -36,10 +36,11 @@ Change where the exported translations should be stored using `--downloadPath` p
 --downloadPath ./src/{lang}/{ns}/messages.json
 ```
 
-Available placeholders for download path:
+Available placeholders for a download path:
 
 - `{lang}` - language key
 - `{ns}` - namespace
+- `{customer}` - customer key (if you are using [customer translations](https://simplelocalize.io/docs/general/customer-specific-translations/))
 
 You can use the placeholders as a part of a directory name, or a file name.
 

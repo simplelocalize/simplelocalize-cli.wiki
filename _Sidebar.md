@@ -19,7 +19,7 @@
 - `extract` - extract keys from source code
 - `purge` - clear all project data
 
-Translation Hosting commands:
+[Translation Hosting commands](https://github.com/simplelocalize/simplelocalize-cli/wiki/Translation-Hosting):
 
 - `pull` - download from CDN
 - `publish` - publish changes to CDN

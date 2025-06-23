@@ -1,5 +1,3 @@
-[![codecov](https://codecov.io/gh/simplelocalize/simplelocalize-cli/branch/master/graph/badge.svg)](https://codecov.io/gh/simplelocalize/simplelocalize-cli)
-
 **SimpleLocalize CLI** is a command-line tool that allows you to manage translations in your software project,
 and it's a great tool for CI/CD pipelines and localization automation.
 

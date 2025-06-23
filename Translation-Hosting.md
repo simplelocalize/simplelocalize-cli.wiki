@@ -1,3 +1,5 @@
+There are two commands that operates on [translation hosting](https://simplelocalize.io/translation-hosting/) resources which is `publish` and `pull`.
+
 ## Publish translations
 
 Publish command updates translations on [translation hosting](https://simplelocalize.io/translation-hosting/). It behaves exactly the same as publish buttons in Web UI (Project -> Hosting).

@@ -1,9 +1,3 @@
-<p align="center">
-  <a href="https://simplelocalize.io/">
-    <img src="https://github.com/simplelocalize/simplelocalize-cli/raw/master/static/simplelocalize-git-hero.png">
-  </a>
-</p>
-
 [![codecov](https://codecov.io/gh/simplelocalize/simplelocalize-cli/branch/master/graph/badge.svg)](https://codecov.io/gh/simplelocalize/simplelocalize-cli)
 
 **SimpleLocalize CLI** is a command-line tool that allows you to manage translations in your software project,

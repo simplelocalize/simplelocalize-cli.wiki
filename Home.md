@@ -1,12 +1,3 @@
-**SimpleLocalize CLI** is a command-line tool that allows you to manage translations in your software project,
-and it's a great tool for CI/CD pipelines and localization automation.
-
-- **Upload and download translations** - synchronise translation between your source code and [Translation Editor](https://simplelocalize.io/translation-editor/).
-- **[Auto-translate strings](https://simplelocalize.io/auto-translation/)** - Start auto-translation jobs from the command-line and get translated strings in a few minutes.
-- **[Host translations](https://simplelocalize.io/translation-hosting/)** - Push and pull translations from Translation Hosting to your project using the command-line.
-- **[GitHub Actions support](https://github.com/simplelocalize/github-action-cli/)** - Use SimpleLocalize CLI in your GitHub Actions workflows.
-- **Check project status** - Get project details from the command-line and check if your translations are up-to-date.
-
 ## Installation
 
 The installation process is automated by command-line scripts. Both scripts for Windows (PowerShell) and macOS/Linux/Windows downloads a binary file with CLI, copies it to user files and makes it available to run anywhere in the system from a command-line.

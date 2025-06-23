@@ -99,7 +99,7 @@ Customize import using options using `--uploadOptions`, for example:
 [See list of all available upload options](https://simplelocalize.io/docs/general/options/#importupload-options)
 
 
-# Examples
+## Examples
 
 ### One file with multiple languages
 

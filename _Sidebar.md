@@ -6,6 +6,7 @@
 * [Installation](https://github.com/simplelocalize/simplelocalize-cli/wiki)
 * [Download translations](/simplelocalize/simplelocalize-cli/wiki/Download-translations)
 * [Upload translations](/simplelocalize/simplelocalize-cli/wiki/Upload-translations)
+* [Auto-translate](/simplelocalize/simplelocalize-cli/wiki/Auto-translate)
 * [Configuration file](/simplelocalize/simplelocalize-cli/wiki/Configuration-file)
 * [Translation Hosting](/simplelocalize/simplelocalize-cli/wiki/Translation-Hosting)
 * [Other commands](/simplelocalize/simplelocalize-cli/wiki/Additional-commands)

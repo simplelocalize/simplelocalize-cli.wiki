@@ -27,16 +27,16 @@ simplelocalize [command] ...parameters
 
 ### Available commands:
 
-- `init` - creates a sample configuration file
-- `status` - gets translation project details
-- `upload` - uploads translation files or translation keys 
-- `download` - downloads translation files
-- `auto-translate` - starts auto-translation jobs
-- `purge` - removes all translation, translation keys and languages from the project
-- `extract` - finds and extracts translation keys in your project files
+- [`init`](/simplelocalize/simplelocalize-cli/wiki/Additional-commands) - creates a sample configuration file
+- [`status`](/simplelocalize/simplelocalize-cli/wiki/Additional-commands) - gets translation project details
+- [`upload`](/simplelocalize/simplelocalize-cli/wiki/Upload-translations) - uploads translation files or translation keys 
+- [`download`](/simplelocalize/simplelocalize-cli/wiki/Download-translations) - downloads translation files
+- [`auto-translate`](/simplelocalize/simplelocalize-cli/wiki/Auto%E2%80%90translate) - starts auto-translation jobs
+- [`purge`](/simplelocalize/simplelocalize-cli/wiki/Additional-commands) - removes all translation, translation keys and languages from the project
+- [`extract`](/simplelocalize/simplelocalize-cli/wiki/Additional-commands) - finds and extracts translation keys in your project files
 
 
-[Translation Hosting commands](https://github.com/simplelocalize/simplelocalize-cli/wiki/Translation-Hosting):
+Translation Hosting commands:
 
-- `pull` - downloads translation files from translation hosting
-- `publish` - publishes translations to translation hosting environment
+- [`pull`](https://github.com/simplelocalize/simplelocalize-cli/wiki/Translation-Hosting) - downloads translation files from translation hosting
+- [`publish`](https://github.com/simplelocalize/simplelocalize-cli/wiki/Translation-Hosting) - publishes translations to translation hosting environment

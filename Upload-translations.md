@@ -21,7 +21,7 @@ simplelocalize upload
 
 ## Configuration
 
-### Input file
+### Input translation file(s)
 
 Choose which file(s) should be uploaded using `--uploadPath`, for example:
 

@@ -10,10 +10,9 @@
 * [Configuration file](/simplelocalize/simplelocalize-cli/wiki/Configuration-file)
 * [Translation Hosting](/simplelocalize/simplelocalize-cli/wiki/Translation-Hosting)
 * [Other commands](/simplelocalize/simplelocalize-cli/wiki/Additional-commands)
+* [Troubleshooting](/simplelocalize/simplelocalize-cli/wiki/Troubleshooting)
 
-## Support
-
-Please refer to the [official SimpleLocalize documentation](https://simplelocalize.io/docs/cli/get-started/). That should help you troubleshoot common issues. For additional help, you can reach out to us on one of these channels:
+## Links
 
 - [GitHub](https://github.com/simplelocalize/simplelocalize-cli/issues) (Bug and issue reports)
 - [Discord](https://discord.gg/wpm5PTCxxG)

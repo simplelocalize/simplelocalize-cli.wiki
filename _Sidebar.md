@@ -13,11 +13,11 @@
 
 ## Links
 
-- [GitHub](https://github.com/simplelocalize/simplelocalize-cli/issues) (Bug and issue reports)
-- [Discord](https://discord.gg/wpm5PTCxxG)
-- [Email](mailto:contact@simplelocalize.io) (General support)
-- [Changelog](https://simplelocalize.io/changelog/) (Product updates)
-- [YouTube](https://www.youtube.com/channel/UCBpYo2UnHwDGyK175SAKTig) (How-to tutorials)
+- [GitHub](https://github.com/simplelocalize/simplelocalize-cli/issues) - bugs
+- [Discord](https://discord.gg/wpm5PTCxxG) - community 
+- [Email](mailto:contact@simplelocalize.io) - support
+- [Changelog](https://simplelocalize.io/changelog/) - product updates
+- [YouTube](https://www.youtube.com/channel/UCBpYo2UnHwDGyK175SAKTig) - how-to tutorials
 
 ---
 

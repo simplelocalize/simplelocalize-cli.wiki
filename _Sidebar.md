@@ -20,3 +20,5 @@ Please refer to the [official SimpleLocalize documentation](https://simplelocali
 - [Email](mailto:contact@simplelocalize.io) (General support)
 - [Changelog](https://simplelocalize.io/changelog/) (Product updates)
 - [YouTube](https://www.youtube.com/channel/UCBpYo2UnHwDGyK175SAKTig) (How-to tutorials)
+
+

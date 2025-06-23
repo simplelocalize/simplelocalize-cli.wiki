@@ -1,6 +1,3 @@
-[Report issue](https://github.com/simplelocalize/simplelocalize-cli/issues)
-
-
 ## simplelocalize: No such file or directory
 
 Please make sure that you installed the CLI properly. See our [getting started with CLI page](/docs/cli/get-started/)

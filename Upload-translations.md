@@ -1,30 +1,83 @@
-Upload command takes your local files and uploads them to SimpleLocalize. You can specify a path to the file or use placeholders to upload many files at once. 
-A good practise is to **upload only source translations** instead of uploading all translations on each run. You can use `{lang}` placeholder to specify language or locale and `{ns}` placeholder to specify namespace,
-e.g.: `./src/translations/{lang}/{ns}.json`.
+Upload command takes your local files and uploads them to SimpleLocalize. A good practise is to **upload only source translations** instead of uploading all translations on each run.
 
 ```shell
 simplelocalize upload 
-  --apiKey <PROJECT_API_KEY>
-  --uploadPath <UPLOAD_PATH_PATTERN>
-  --uploadFormat <UPLOAD_FORMAT>
+  --apiKey PROJECT_API_KEY
+  --uploadPath INPUT_FILE
+  --uploadFormat FILE_FORMAT
 ```
 
-Upload format is a format of the file(s) with translations. [See available upload formats](https://simplelocalize.io/docs/general/file-formats/)
+#### Example
 
-**Additional parameters:**
-- `--replace` allows you to **replace** existing translations with new ones,
-- `--dryRun` allows you to **check** what translation files will be uploaded without actually uploading them,
-- `--namespace` download translations for a specific namespace, e.g.: `--namespace home`,
-- `--customerId` download translations for a specific customer, e.g.: `--customerId ikea`,
-- `--uploadOptions` allows you to pass [additional options](https://simplelocalize.io/docs/general/options/) to the upload command, E.g.: `--options TRIM_LEADING_TRAILING_SPACES`. To pass multiple options, use comma as a separator.
+The command uploads file with English translations.
 
-> Since version 2.7 you can skip 'upload' part in the parameters names, e.g.: `--path` instead of `--uploadPath`.
+```
+simplelocalize upload
+  --apiKey PROJECT_API_KEY
+  --uploadPath ./locales/my-messages.json
+  --uploadFormat single-language-json
+  --uploadLanguageKey en
+```
 
-Learn more about [upload translations command](https://simplelocalize.io/docs/cli/upload-translations/).
+## Configuration
+
+### Input translations
+
+Choose which file(s) should be uploaded using `--uploadPath`, for example:
+
+```
+# one file
+--uploadPath ./locales/messages.json
+
+# translations with namespaces
+--uploadPath ./locales/{ns}/messages_en.json
+
+# all translations with namespaces (not recommended)
+--uploadPath ./locales/{ns}/messages_{lang}.json
+```
+
+Whenever you upload translations please make sure you set the language key using `--uploadLanguageKey`, otherwise the system will import only translation keys without the actual content.
+
+It's not recommended to push translations for every language on upload as it unnecessary extends the upload process. [Read step-by-step localisation workflow for tips and recommendations](https://simplelocalize.io/blog/posts/step-by-step-localization-workflow-for-developers/)
+
+### Language of the translations
+
+Determine into which language the translations should be assigned using `--uploadLanguageKey` parameter, for example:
+
+```
+--uploadLanguageKey en
+```
+
+### Dry run
+
+You can test the upload command using `--dryRun` parameter that will list files to upload without uploading them, for example:
+
+```
+--dryRun
+```
+
+### Update translations 
+
+By default, only empty translations are updated with the values from the upload, you can update existing values using `--replace` parameter, for example:
+
+```
+--replace
+```
+
+### Options
+
+Customize import using options using `--uploadOptions`, for example:
+
+```
+--uploadOptions UPDATE_ORDER,MARK_AS_ACCEPTED
+```
+
+[See list of all available downloads options](https://simplelocalize.io/docs/general/options/#importupload-options)
+
 
 # Examples
 
-## One file with multiple languages
+### One file with multiple languages
 
 ```bash
 .
@@ -40,7 +93,7 @@ simplelocalize upload
   --uploadFormat multi-language-json
 ```
 
-## One file per language
+### One file per language
 
 In this example we upload only source translations from `./en/messages.json` and uses `--uploadLanguageKey en-GB` to specify language key for the uploaded file for the Translation Editor.
 It's a recommended way to upload source translations.
@@ -64,7 +117,7 @@ simplelocalize upload
   --uploadFormat single-language-json
 ```
 
-## One file per language using placeholders
+### One file per language using placeholders
 
 In this example we use `{lang}` placeholder to upload **many files** at once and specify language key for each file. 
 It's not a recommended way to upload source translations, as it uploads more files than necessary.
@@ -87,7 +140,7 @@ simplelocalize upload
   --uploadFormat single-language-json
 ```
 
-## One file per language and namespace
+### One file per language and namespace
 
 In this example we use `{ns}` placeholder to upload **many files** at once for the English language. We used `--uploadLanguageKey en-GB` to specify language key for the uploaded file for the Translation Editor.  
 

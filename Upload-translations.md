@@ -36,7 +36,7 @@ Choose which file(s) should be uploaded using `--uploadPath`, for example:
 --uploadPath ./locales/{ns}/messages_{lang}.json
 ```
 
-Available placeholders for download path:
+Available placeholders for upload path:
 
 - `{lang}` - language key
 - `{ns}` - namespace

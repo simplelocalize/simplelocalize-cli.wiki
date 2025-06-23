@@ -1,4 +1,4 @@
-Pull command downloads files from [translation hosting].
+Pull command downloads files from [translation hosting](https://simplelocalize.io/translation-hosting/).
 
 ```
 simplelocalize pull

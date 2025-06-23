@@ -1,4 +1,4 @@
-Upload command takes your local files and uploads them to SimpleLocalize. A good practise is to **upload only source translations** instead of uploading all translations on each run.
+Upload command takes your local files and uploads them to SimpleLocalize. It works similarly to the [download command](/simplelocalize/simplelocalize-cli/wiki/Download-translations) 
 
 ```shell
 simplelocalize upload 

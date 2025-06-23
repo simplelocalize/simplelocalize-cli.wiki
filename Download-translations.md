@@ -31,7 +31,6 @@ Change where the exported translations should be stored using `--downloadPath` p
 
 # split by language and namespace
 --downloadPath ./src/{lang}/{ns}/messages.json
-
 ```
 
 Available placeholders for download path:

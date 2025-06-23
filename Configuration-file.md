@@ -1,5 +1,3 @@
-
-
 ## Configuration file
 Use configuration file to simplify your bash command.
 Arguments used in command always override properties set in the configuration file.

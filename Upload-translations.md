@@ -189,3 +189,21 @@ simplelocalize upload
   --uploadLanguageKey en-GB
   --uploadFormat single-language-json
 ```
+
+### Upload customer translations
+
+This option is only available with a [Business plan](https://simplelocalize.io/pricing/).
+
+```bash
+.
+└── locales
+    └── ikea-translations.json
+```
+
+```shell
+simplelocalize upload \
+ --apiKey MY_API_KEY \
+ --uploadPath ./locales/ikea-translations.json \
+ --uploadCustomerId ikea \
+ --uploadFormat multi-language-json
+```

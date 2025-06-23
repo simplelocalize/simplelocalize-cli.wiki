@@ -4,8 +4,8 @@
 ## 📦 Getting Started
 
 * [Installation](https://github.com/simplelocalize/simplelocalize-cli/wiki)
-* [Download translations](/simplelocalize/simplelocalize-cli/wiki/Download-translations)
 * [Upload translations](/simplelocalize/simplelocalize-cli/wiki/Upload-translations)
+* [Download translations](/simplelocalize/simplelocalize-cli/wiki/Download-translations)
 * [Auto-translate](/simplelocalize/simplelocalize-cli/wiki/Auto%E2%80%90translate)
 * [Configuration file](/simplelocalize/simplelocalize-cli/wiki/Configuration-file)
 * [Translation Hosting](/simplelocalize/simplelocalize-cli/wiki/Translation-Hosting)

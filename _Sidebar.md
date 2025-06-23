@@ -5,9 +5,9 @@
 
 * [Installation]()
 * [Features]()
-* [Configuration file]()
-* [Download translations]()
-* [Upload translations]()
+* [Configuration file](/simplelocalize/simplelocalize-cli/wiki/Configuration-file)
+* [Download translations](/simplelocalize/simplelocalize-cli/wiki/Download-translations)
+* [Upload translations](/simplelocalize/simplelocalize-cli/wiki/Upload-translations)
 
 ## Available commands
 

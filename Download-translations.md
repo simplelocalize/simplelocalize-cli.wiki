@@ -1,4 +1,4 @@
-Download command takes translation from SimpleLocalize and downloads them to your local files. It works similarly to the [upload command](/simplelocalize/simplelocalize-cli/wiki/Upload-translations) 
+Download command takes translation from SimpleLocalize and saves them to your local files. It works similarly to the [upload command](/simplelocalize/simplelocalize-cli/wiki/Upload-translations) 
 
 ```shell
 simplelocalize download 

@@ -13,7 +13,7 @@
 
 ## Links
 
-- [GitHub](https://github.com/simplelocalize/simplelocalize-cli/issues) - bugs
+- [GitHub issues](https://github.com/simplelocalize/simplelocalize-cli/issues) - bug reports
 - [Discord](https://discord.gg/wpm5PTCxxG) - community 
 - [Email](mailto:contact@simplelocalize.io) - support
 - [Changelog](https://simplelocalize.io/changelog/) - product updates

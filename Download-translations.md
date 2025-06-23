@@ -21,7 +21,7 @@ simplelocalize download
 
 ## Configuration
 
-### Output file path
+### Output translation file(s)
 
 Change where the exported translations should be stored using `--downloadPath` parameter, for example:
 

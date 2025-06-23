@@ -11,21 +11,6 @@
 * [Translation Hosting](/simplelocalize/simplelocalize-cli/wiki/Translation-Hosting)
 * [Other commands](/simplelocalize/simplelocalize-cli/wiki/Additional-commands)
 
-## Available commands
-
-- `init` - init config file
-- `status` - get project status
-- `upload` - upload translations 
-- `download` - download translations
-- `auto-translate` - auto-translate content
-- `extract` - extract keys from source code
-- `purge` - clear all project data
-
-[Translation Hosting commands](https://github.com/simplelocalize/simplelocalize-cli/wiki/Translation-Hosting):
-
-- `pull` - download from CDN
-- `publish` - publish changes to CDN
-
 ## Support
 
 Please refer to the [official SimpleLocalize documentation](https://simplelocalize.io/docs/cli/get-started/). That should help you troubleshoot common issues. For additional help, you can reach out to us on one of these channels:

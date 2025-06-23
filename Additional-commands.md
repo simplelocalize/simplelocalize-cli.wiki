@@ -1,4 +1,4 @@
-## Initialize configuration file
+### Initialize configuration file
 
 Command creates a sample [configuration file](/simplelocalize/simplelocalize-cli/wiki/Configuration-file) in the current directory.
 
@@ -6,7 +6,7 @@ Command creates a sample [configuration file](/simplelocalize/simplelocalize-cli
 simplelocalize init
 ```
 
-## Get project details
+### Get project details
 
 Command gets project details and prints them to the console.
 

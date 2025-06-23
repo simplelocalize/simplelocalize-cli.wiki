@@ -7,16 +7,19 @@ simplelocalize download
   --downloadFormat FILE_FORMAT
 ```
 
-## Example
+#### Example
+
+The command downloads translation files for 3 languages, as `single-language-json`, to `./locales` directory as `messages_en.json`, `messages_de.json`, `messages_fr.json`
 
 ```shell
 simplelocalize download 
   --apiKey <PROJECT_API_KEY>
-  --downloadPath ./src/{ns}/messages_{lang}.json
+  --downloadPath ./src/messages_{lang}.json
   --downloadFormat single-language-json
   --downloadLanguageKey en,de,fr
 ```
 
+## Configuration
 
 ### Output file path
 

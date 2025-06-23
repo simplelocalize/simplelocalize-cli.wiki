@@ -19,7 +19,7 @@ See [releases](https://github.com/simplelocalize/simplelocalize-cli/releases) fo
 ## Usage
 
 The command-line tool offers several commands to execute. All of them requires Project API Key that is unique for each project. 
-You can set `apiKey` in simplelocalize.yml configuration file, pass it as parameter with `--apiKey` or set it by environment variable `SIMPLELOCALIZE_API_KEY`.
+You can set `apiKey` in simplelocalize.yml [configuration file](/simplelocalize-cli/wiki/Configuration-file), pass it as parameter with `--apiKey` or set it by environment variable `SIMPLELOCALIZE_API_KEY`.
 
 ```shell
 simplelocalize [command] ...parameters

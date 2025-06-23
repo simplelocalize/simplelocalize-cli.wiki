@@ -21,7 +21,7 @@ simplelocalize upload
 
 ## Configuration
 
-### Input translations
+### Input file
 
 Choose which file(s) should be uploaded using `--uploadPath`, for example:
 
@@ -36,9 +36,25 @@ Choose which file(s) should be uploaded using `--uploadPath`, for example:
 --uploadPath ./locales/{ns}/messages_{lang}.json
 ```
 
-Whenever you upload translations please make sure you set the language key using `--uploadLanguageKey`, otherwise the system will import only translation keys without the actual content.
+Available placeholders for download path:
 
-It's not recommended to push translations for every language on upload as it unnecessary extends the upload process. [Read step-by-step localisation workflow for tips and recommendations](https://simplelocalize.io/blog/posts/step-by-step-localization-workflow-for-developers/)
+- `{lang}` - language key
+- `{ns}` - namespace
+
+You can use the placeholders as a part of a directory name, or a file name.
+
+> **It's not recommended** to push translations for every language on upload, as it's unnecessary extends the upload process. [Read a step-by-step localization workflow for tips and recommendations](https://simplelocalize.io/blog/posts/step-by-step-localization-workflow-for-developers/)
+
+### File format
+
+Change the exported translations format using `--downloadFormat` parameter, for example:
+
+```
+--uploadFormat java-properties
+```
+
+[See list of available file formats](https://simplelocalize.io/docs/general/file-formats/)
+
 
 ### Language of the translations
 
@@ -48,20 +64,28 @@ Determine into which language the translations should be assigned using `--uploa
 --uploadLanguageKey en
 ```
 
+Whenever you upload translations please make sure you set the language key using `--uploadLanguageKey`, otherwise the system will import only translation keys without the actual content.
+
 ### Dry run
 
 You can test the upload command using `--dryRun` parameter that will list files to upload without uploading them, for example:
 
-```
---dryRun
+```bash
+simplelocalize upload
+  --uploadPath ./locales/{ns}/messages_{lang}.json
+  --uploadFormat single-language-json
+  --dryRun # <-- add this
 ```
 
 ### Update translations 
 
 By default, only empty translations are updated with the values from the upload, you can update existing values using `--replace` parameter, for example:
 
-```
---replace
+```bash
+simplelocalize upload
+  --uploadPath ./locales/messages.json
+  --uploadFormat multi-language-json
+  --replace # <-- add this
 ```
 
 ### Options

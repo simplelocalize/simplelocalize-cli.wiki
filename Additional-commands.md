@@ -1,4 +1,4 @@
-### Initialize configuration file
+## Initialize configuration file
 
 Command creates a sample [configuration file](/simplelocalize/simplelocalize-cli/wiki/Configuration-file) in the current directory.
 
@@ -6,7 +6,7 @@ Command creates a sample [configuration file](/simplelocalize/simplelocalize-cli
 simplelocalize init
 ```
 
-### Get project details
+## Get project details
 
 Command gets project details and prints them to the console.
 
@@ -14,7 +14,7 @@ Command gets project details and prints them to the console.
 simplelocalize status --apiKey PROJECT_API_KEY
 ```
 
-### Purge translations
+## Purge translations
 
 Command removes all translations, translation keys and languages from the project
 
@@ -25,7 +25,7 @@ simplelocalize purge --apiKey PROJECT_API_KEY
 simplelocalize purge --apiKey PROJECT_API_KEY --force
 ```
 
-### Extract translation keys (deprecated)
+## Extract translation keys (deprecated)
 
 Extract command finds translation keys and translations from project source code at `<SEARCH_DIRECTORY>` and exports them to `extraction.json` file that uses `simplelocalize-json` file format.
 

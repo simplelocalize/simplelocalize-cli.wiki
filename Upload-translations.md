@@ -79,7 +79,7 @@ simplelocalize upload
 
 ### Update translations 
 
-By default, only empty translations are updated with the values from the upload, you can update existing values using `--replace` parameter, for example:
+By default, only empty translations are updated with the values from the upload, you can update existing values using `--overwrite` parameter, for example:
 
 ```bash
 simplelocalize upload
@@ -87,6 +87,8 @@ simplelocalize upload
   --uploadFormat multi-language-json
   --overwrite # <-- add this
 ```
+
+> **Note**: `--overwrite` is a shorthand for `--uploadOptions REPLACE_TRANSLATION_IF_FOUND` and it will update all existing translations with the values from the upload.
 
 ### Options
 

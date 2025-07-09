@@ -90,6 +90,17 @@ simplelocalize upload
 
 > **Note**: `--overwrite` is a shorthand for `--uploadOptions REPLACE_TRANSLATION_IF_FOUND` and it will update all existing translations with the values from the upload.
 
+### Preview changes
+
+You can preview changes before the upload command using `--preview` parameter that will list files to upload without importing them, for example:
+
+```bash
+simplelocalize upload
+  --uploadPath ./locales/{ns}/messages_{lang}.json
+  --uploadFormat single-language-json
+  --preview # <-- add this
+```
+
 ### Options
 
 Customize import using options using `--uploadOptions`, for example:

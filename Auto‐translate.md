@@ -7,18 +7,21 @@ simplelocalize auto-translate --apiKey PROJECT_API_KEY
 ```
 
 
-### Auto-translate specified languages
-
-Pass one or more language keys in `--languageKeys` parameter, to auto-translate selected texts.
-
-```properties
-simplelocalize auto-translate --apiKey PROJECT_API_KEY --languageKeys en,fr,de,pl
-```
-
-## Auto-translate with force
+### Auto-translate with force
 
 Use `--force` parameter to auto-translate all texts, even if they are already translated.
 
 ```properties
-simplelocalize auto-translate --apiKey PROJECT_API_KEY --languageKeys de,pl --force
+simplelocalize auto-translate --apiKey PROJECT_API_KEY --languageKeys en,fr,de,pl --force
+```
+
+> **Note**: This will overwrite existing translations, so use it with caution. This options is a shortcut for `--autoTranslateOptions FORCE_REPLACE`.
+
+
+### Auto-translate with custom options
+
+Use `--autoTranslateOptions` parameter to pass custom options to the auto-translate command, for example: `USE_TRANSLATION_KEYS`.
+
+```properties
+simplelocalize auto-translate --apiKey PROJECT_API_KEY --languageKeys en,fr,de,pl --autoTranslateOptions USE_TRANSLATION_KEYS
 ```

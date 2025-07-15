@@ -27,6 +27,9 @@ simplelocalize purge --apiKey PROJECT_API_KEY --force
 
 ## Extract translation keys (deprecated)
 
+
+> Please check [@simplelocalize/i18n-key-scanner](https://github.com/simplelocalize/i18n-key-scanner)
+
 Extract command finds translation keys and translations from project source code at `<SEARCH_DIRECTORY>` and exports them to `extraction.json` file that uses `simplelocalize-json` file format.
 
 ```properties
@@ -36,3 +39,5 @@ simplelocalize extract
 ```
 
 [Available project types](https://simplelocalize.io/docs/cli/i18n-keys-extraction/).
+
+

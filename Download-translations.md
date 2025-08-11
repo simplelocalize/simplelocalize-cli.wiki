@@ -75,6 +75,19 @@ You can change the default sort order using `--downloadSort` parameter with one 
 - `NAMESPACES` - sort by namespaces alphabetically 
 - `IMPORT_ORDER` - sort by the import order
 
+### Tags
+
+You can download translations with specific tags using `--downloadTags` parameter (or simply `--tags`), for example:
+
+```
+simplelocalize upload
+  --downloadPath ./messages_{lang}.json
+  --downloadFormat single-language-json
+  --downloadTags Premium,Development,_none
+```
+
+Use `_none` to include translations without any tags.
+
 
 ### Options
 

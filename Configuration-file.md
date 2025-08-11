@@ -29,6 +29,9 @@ apiKey: API_KEY
 uploadPath: ./source-translations/messages_en.json
 uploadLanguageKey: en-GB
 uploadFormat: single-language-json
+uploadTags:
+  - 'development'
+  - 'staging'
 uploadOptions:
   # by default, the 'upload' command only adds new keys and fills empty translations, 
   # add this option to overwrite existing translations with values from the uploaded file
@@ -38,6 +41,9 @@ uploadOptions:
 downloadPath: ./output-translations/messages_{lang}.json
 downloadLanguageKeys: ['de-DE', 'fr-FR', 'pl-PL']
 downloadFormat: single-language-json
+downloadTags:
+  - 'development'
+  - 'staging'
 downloadOptions:
   - WRITE_NESTED
 

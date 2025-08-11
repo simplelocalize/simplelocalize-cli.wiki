@@ -101,6 +101,19 @@ simplelocalize upload
   --preview # <-- add this
 ```
 
+### Tags
+
+You can assign tags during the upload using `--uploadTags` (or simply `--tags`) 
+
+```
+simplelocalize upload
+  --uploadPath ./messages_{lang}.json
+  --uploadFormat single-language-json
+  --uploadTags Premium,Development
+```
+
+Use `_none` to clear tags.
+
 ### Options
 
 Customize import using options using `--uploadOptions`, for example:

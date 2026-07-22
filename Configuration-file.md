@@ -47,6 +47,19 @@ downloadTags:
 downloadOptions:
   - WRITE_NESTED
 
+## Language mapping
+# Mapping between SimpleLocalize language key and {lang} placeholder.
+# On download the SimpleLocalize language key is mapped to the {lang} placeholder,
+# On upload the {lang} placeholder is mapped back to the SimpleLocalize language key.
+# This can be used to customize where files are downloaded,
+# e.g., to download 'en' to '/values/' instead of '/values-en/'.
+mappings:
+  lang:
+    - languageKey: "en"
+      placeholder: ""      # download 'en' to ./res/values/strings.xml
+    - languageKey: "de"
+      placeholder: "-de"   # download 'de' to ./res/values-de/strings.xml
+
 # Properties used by 'extract' command
 searchDir: ./src
 projectType: yahoo/react-intl

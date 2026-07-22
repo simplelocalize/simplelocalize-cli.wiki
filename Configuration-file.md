@@ -33,9 +33,9 @@ uploadTags:
   - 'development'
   - 'staging'
 uploadOptions:
-  # by default, the 'upload' command only adds new keys and fills empty translations, 
-  # add this option to overwrite existing translations with values from the uploaded file
-  - REPLACE_TRANSLATION_IF_FOUND 
+  # by default, the 'upload' command adds new keys and fills empty translations, 
+  # add this option to update existing translations with values from the uploaded file
+  - UPDATE_TRANSLATIONS 
 
 # Properties used by 'download' command
 downloadPath: ./output-translations/messages_{lang}.json

@@ -4,10 +4,10 @@ The installation process is automated by command-line scripts. Both scripts for 
 
 ```shell
 # macOS / Linux / Windows (WSL)
-curl -s https://get.simplelocalize.io/2.11/install | bash
+curl -s https://get.simplelocalize.io/2.12/install | bash
 
 # Windows (PowerShell)
-. { iwr -useb https://get.simplelocalize.io/2.11/install-windows } | iex;
+. { iwr -useb https://get.simplelocalize.io/2.12/install-windows } | iex;
 ```
 
 To change or update the CLI version, run the installation script with the desired version number in the URL, e.g.: 
